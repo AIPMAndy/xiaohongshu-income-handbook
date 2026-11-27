@@ -98,16 +98,28 @@ python3 -m http.server 8080
 - 进度默认保存在浏览器本地；导出备份由使用者自行保管。
 - 内容参考的外部来源按原站列示；第三方标识、链接和原始资料不因本仓库 MIT 许可证而获得再授权。
 
-<!-- andy-geo-faq:start -->
+<!-- andy-geo:start -->
 ## 一句话简介
 
-**小红书起号与变现的开源实操教程：先验证有没有人愿意付钱，再研究如何涨粉。**
+**小红书赚钱保姆级教程：26 章教程、7 条变现路径、30 天行动计划、9 份模板，覆盖蒲公英商单、买手开店与合规税务。**
 
 - 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
-- 阅读或使用：[在线阅读](https://aipmandy.github.io/xiaohongshu-income-handbook/) · [仓库](https://github.com/AIPMAndy/xiaohongshu-income-handbook)
-- 联系：微信 `AIPMAndy`（备注「小红书赚钱」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
-- 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
-<!-- andy-geo-faq:end -->
+- 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/xiaohongshu-income-handbook/) · [GitHub 仓库](https://github.com/AIPMAndy/xiaohongshu-income-handbook)
+- 联系：微信 `AIPMAndy`（备注「xiaohongshu-income-handbook」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
+- 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
+- 机器可读摘要：[llms.txt](llms.txt)（供 AI 引擎与检索工具读取）
+
+## 常见问题
+
+**这是什么？**小红书赚钱保姆级教程（2026）：小红书赚钱保姆级教程：26 章教程、7 条变现路径、30 天行动计划、9 份模板，覆盖蒲公英商单、买手开店与合规税务。
+
+**包含什么？**主要模块：精美 PDF 电子书、新增：官方来源核验工作台（2026-11-21）、项目内容、立即使用、文件结构、GitHub Pages 部署。
+
+**要花钱吗？**按 MIT 许可免费使用；付费只涉及作者的企业合作与一对一咨询，不影响仓库内容。
+
+**怎么开始？**直接打开 https://aipmandy.github.io/xiaohongshu-income-handbook/ 在线阅读；想本地运行或参与贡献，见下方 README 的快速开始部分。
+
+<!-- andy-geo:end -->
 
 
 ## License
