@@ -82,7 +82,7 @@
   function makeRoutes(){
     const root = $('#routeGrid');root.replaceChildren();
     for(const [icon,title,desc,id,qualifier,tag] of routeData){
-      const a=h('a','route-card glass');a.href='#guide';a.setAttribute('aria-label','查看'+title+'完整章节');
+      const a=h('a','route-card glass');a.href='#guide';
       a.append(h('span','route-icon',icon),h('span','route-badge',tag),h('h3','',title),h('p','',desc),h('div','route-foot',qualifier+' →'));
       a.addEventListener('click',()=>{const ix=book.chapters.findIndex(c=>c.id===id);if(ix!==-1)selectChapter(ix);});root.append(a);
     }
@@ -92,6 +92,26 @@
     $('#progressFill').style.width=(chapterDone.size/book.chapters.length*100)+'%';
     $('#dayProgress').textContent='已完成 '+dayDone.size+' / '+book.plan.length+' 天';
   }
+function chapterSearchHelp(){
+  const box=document.createElement('div');
+  box.className='search-help';
+  const message=document.createElement('span');
+  message.setAttribute('role','status');
+  const button=document.createElement('button');
+  button.type='button';
+  button.dataset.resetSearch='';
+  for(const [lang,name,text,label] of [["zh-CN", "cn", "没有匹配的章节，试试“选题”。", "清空搜索"], ["en", "en", "No chapters found. Try 选题 for story ideas.", "Clear search"]]){
+    for(const [node,value] of [[message,text],[button,label]]){
+      const span=document.createElement('span');
+      span.className=name;
+      span.lang=lang;
+      span.textContent=value;
+      node.append(span);
+    }
+  }
+  box.append(message,button);
+  return box;
+}
   function renderChapterList(){
     const root=$('#chapterList');root.replaceChildren();const q=$('#chapterSearch').value.toLowerCase().trim();let last='';let count=0;
     book.chapters.forEach((c,i)=>{
@@ -101,7 +121,7 @@
       button.append(h('span','chapter-num',chapterDone.has(c.id)?'✓':String(i+1).padStart(2,'0')),h('span','',c.title));
       button.addEventListener('click',()=>selectChapter(i));root.append(button);
     });
-    if(!count)root.append(h('div','chapter-group','没找到相关章节，可以换个关键词。'));
+    if(!count)root.append(chapterSearchHelp());
   }
   function renderChapter(){
     const c=book.chapters[currentChapter];
@@ -182,8 +202,6 @@
     document.querySelectorAll('[data-preset]').forEach(b=>b.addEventListener('click',()=>preset(b.dataset.preset)));
     document.querySelectorAll('.calc-grid input').forEach(x=>x.addEventListener('input',calculate));
     $('#copyWechat').addEventListener('click',()=>copy('AIPMAndy'));
-    const mobile=$('#mobileMenu'),links=$('#mobileLinks');mobile.addEventListener('click',()=>{const opened=mobile.getAttribute('aria-expanded')==='true';mobile.setAttribute('aria-expanded',String(!opened));links.hidden=opened;});
-    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.hidden=true;mobile.setAttribute('aria-expanded','false');}));
   }
   setup();
 })();

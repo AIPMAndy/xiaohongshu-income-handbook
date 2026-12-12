@@ -5,6 +5,7 @@
   if(!data) return;
   const $=s=>document.querySelector(s);
   const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n};
+  $('#personaSheet').tabIndex=0;
   const storageKey='xhs-launch-checklist-v1';
   let active='service';
   const keys=['service','digital','store','local'];
