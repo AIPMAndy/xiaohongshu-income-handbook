@@ -10,3 +10,12 @@
 - 微信：AIPMAndy
 - X：https://x.com/AIPMAndy
 - 内容免费使用。企业合作或个人陪跑请先沟通，公开页不公示价格。
+
+## [小红书运营实操手册](https://aipmandy.github.io/xiaohongshu-income-handbook/)
+
+- [开始前的准备](https://aipmandy.github.io/xiaohongshu-income-handbook/#start) 对照清单检查账号设置，在小红书官方应用内完成操作。
+- [改写首篇笔记](https://aipmandy.github.io/xiaohongshu-income-handbook/#notes) 选择行业查看样稿，用真实经历和证据替换示例。
+- [安排 30 天练习](https://aipmandy.github.io/xiaohongshu-income-handbook/#roadmap) 逐日查看练习，记录完成情况。
+- [排查有浏览却没有成交的原因](https://aipmandy.github.io/xiaohongshu-income-handbook/#diagnostic) 填写同一时间段的数据，找出下一步要验证的假设。
+- [核算单笔成本](https://aipmandy.github.io/xiaohongshu-income-handbook/#calculator) 按服务、商单或卖货场景输入价格、成本和工时。计算结果只对应输入的情景。
+- [核对平台规则](https://aipmandy.github.io/xiaohongshu-income-handbook/#sources) 通过原始资料入口检查最新条件，留意手册标注的核验日期。
