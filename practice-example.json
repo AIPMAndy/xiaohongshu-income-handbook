@@ -1,0 +1,58 @@
+{
+  "format": "worked-example/v1",
+  "guide": "xiaohongshu-income-handbook",
+  "canonical": "https://aipmandy.github.io/xiaohongshu-income-handbook/#worked-example",
+  "type": "teaching_example",
+  "authentication": false,
+  "read_only": true,
+  "question": "小红书想写通勤包装得下什么，封面该放什么证据？",
+  "answer": "先写一个能用实拍回答的问题。放入和取出的过程、物品尺寸、装不下的反例，能让读者判断自己的东西是否合适。",
+  "inputs": {
+    "persona": "own_product",
+    "title": "这只通勤包，能装下什么？",
+    "measurements": null
+  },
+  "expected_output": {
+    "shot_list": [
+      "packing_test",
+      "dimensions",
+      "item_that_does_not_fit"
+    ],
+    "verified_capacity": null,
+    "published": false
+  },
+  "steps": "选择“自有商品”，试写“这只通勤包，能装下什么？”。当前只有标题草稿，没有实测尺寸。",
+  "result": "保存标题和三项拍摄计划。容量与适配机型仍待验证，不写成商品结论。",
+  "on_error": "标题留空时先补标题。缺实拍资料时不要写具体容量、机型或销量。",
+  "next_step": "用起号手册核对读者问题和证据，再打开来源核验工作台。",
+  "evidence_boundary": "教学演示。未核验真实用户需求、订单或回款。",
+  "source_review": "2026-12-29",
+  "action": "https://aipmandy.github.io/xiaohongshu-income-handbook/?lang=zh&example=3#exercise",
+  "markdown": "https://aipmandy.github.io/xiaohongshu-income-handbook/practice-example.md",
+  "sources": [
+    {
+      "title": "选题与证据章节",
+      "title_en": "Topic guide",
+      "url": "https://aipmandy.github.io/xiaohongshu-income-handbook/docs/complete-handbook.md"
+    },
+    {
+      "title": "来源核验",
+      "title_en": "Source review",
+      "url": "https://aipmandy.github.io/xiaohongshu-income-handbook/source-audit.html"
+    },
+    {
+      "title": "逐步照做手册",
+      "title_en": "Step-by-step guide",
+      "url": "https://aipmandy.github.io/xiaohongshu-income-handbook/docs/%E4%BB%8E%E9%9B%B6%E8%B5%B7%E5%8F%B7%E5%88%B0%E9%A6%96%E5%8D%95-%E9%80%90%E6%AD%A5%E7%85%A7%E5%81%9A%E7%89%88.md"
+    }
+  ],
+  "en": {
+    "question": "What evidence belongs on a RedNote cover about bag capacity?",
+    "answer": "Start with a question a packing test can answer. Show the items going in and out, their measurements and an item that does not fit.",
+    "steps": "Choose Products and try “What fits in my work bag?” Only the draft exists. There are no verified measurements.",
+    "result": "Keep the headline and three shots. Leave capacity and device fit unverified.",
+    "on_error": "Enter a headline if empty. Without a test, omit capacity, device fit and sales figures.",
+    "next_step": "Review the reader question and evidence in the guide, then open the source checklist.",
+    "evidence_boundary": "Teaching example. No verified customer demand, order or payment."
+  }
+}

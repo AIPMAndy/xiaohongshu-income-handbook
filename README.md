@@ -98,6 +98,14 @@ python3 -m http.server 8080
 - 进度默认保存在浏览器本地；导出备份由使用者自行保管。
 - 内容参考的外部来源按原站列示；第三方标识、链接和原始资料不因本仓库 MIT 许可证而获得再授权。
 
+## 一次可核对的练习
+
+**小红书想写通勤包装得下什么，封面该放什么证据？** 先写一个能用实拍回答的问题。放入和取出的过程、物品尺寸、装不下的反例，能让读者判断自己的东西是否合适。
+
+[按步骤核对](practice-example.md) · [读取输入和预期结果](practice-example.json) · [网页练习](https://aipmandy.github.io/xiaohongshu-income-handbook/?lang=zh&example=3#exercise)
+
+教学演示。未核验真实用户需求、订单或回款。
+
 <!-- andy-geo:start -->
 ## 一句话简介
 
